@@ -12,11 +12,8 @@ A highly scalable, secure, and intuitive mobile solution designed to streamline 
 Core Technical Architecture:
 
 State Management: Provider for efficient, reactive UI updates.
-
 Backend & Security: Supabase-powered backend with enforced Row-Level Security (RLS) for data protection.
-
 Payment Infrastructure: Automated fee processing with Razorpay integration and automated PDF receipt generation.
-
 Modular Design: Clean, layered architecture separating UI, Business Logic (BLoC/Services), and Data layers.
 
 
