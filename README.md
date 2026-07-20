@@ -73,7 +73,7 @@ git clone (https://github.com/priyanshi-devOps11/Achivo_SIH25)
 cd achivo
 Install Dependencies
 flutter pub get
-Run the App-
+Run the App
 flutter run
 
 📘 Helpful Flutter Resources
