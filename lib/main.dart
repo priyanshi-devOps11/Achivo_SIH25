@@ -230,9 +230,8 @@ class MyApp extends StatelessWidget {
   }
 }
 
-// ════════════════════════════════════════════════════════════════
-// APP INITIALIZER
-// ════════════════════════════════════════════════════════════════
+
+
 
 class AppInitializer extends StatefulWidget {
   const AppInitializer({super.key});
