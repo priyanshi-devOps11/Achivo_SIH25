@@ -4,7 +4,7 @@ import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'dart:async';
 
-// ── Core screens ──────────────────────────────────────────────
+// Core screens
 import 'package:achivo/screens/welcome_screen.dart';
 import 'package:achivo/screens/auth_admin_page.dart';
 import 'package:achivo/screens/auth_hod_page.dart';
@@ -507,10 +507,7 @@ class _AppInitializerState extends State<AppInitializer> {
   }
 }
 
-// ════════════════════════════════════════════════════════════════
 // SHARED MODELS (used by old HOD placeholders + main.dart)
-// ════════════════════════════════════════════════════════════════
-
 class Faculty {
   final String id;
   final String name;
@@ -642,9 +639,7 @@ class ApprovalRequest {
   }
 }
 
-// ════════════════════════════════════════════════════════════════
 // LEGACY PLACEHOLDER VIEWS (kept for backward compatibility)
-// ════════════════════════════════════════════════════════════════
 
 class FacultyListView extends StatelessWidget {
   final List<Faculty> faculty;
