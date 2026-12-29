@@ -20,11 +20,8 @@ Modular Design: Clean, layered architecture separating UI, Business Logic (BLoC/
 Key Features:
 
 Role-Based Dashboards: Distinct environments for Admin, HOD, Faculty, and Students.
-
 Automated Fee Workflow: Real-time collection, validation, and automated documentation.
-
 Academic Tracking: Integrated attendance, grading, and leave management modules.
-
 
 ✨ Features:
 
